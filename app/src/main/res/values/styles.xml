@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+    <!-- styles.xml - KEEP only this -->
+    <resources>
+        <style name="TextInputShape" parent="">
+            <item name="cornerFamily">rounded</item>
+            <item name="cornerSize">12dp</item>
+        </style>
+    </resources>
+

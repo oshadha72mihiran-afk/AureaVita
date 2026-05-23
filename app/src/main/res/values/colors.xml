@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_cream">#F5E8C7</color> <!-- 60% Dominant -->
+    <color name="secondary_green">#1A3C34</color> <!-- 30% Supporting -->
+    <color name="accent_gold">#D4A017</color> <!-- 10% Highlights -->
+    <color name="text_dark">#2E2E2E</color> <!-- For readability -->
+    <color name="hint_cream">#F5E8C780</color>
+</resources>

@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">AureaVita</string>
+    <string name="splash_title">Welcome to AureaVita</string>
+    <string name="splash_subtitle">
+        Welcome to AureaVita, where luxury meets tranquility. Inspired by Spa Ceylon’s serenity and Gucci’s elegance,
+        enjoy spa bookings, premium products, meditation, and tracking. Begin your wellness journey now with a tap.
+    </string>
+    <string name="splash_button">Start Your Journey</string>
+
+    <!-- Splash 2 -->
+    <string name="splash2_title">Discover Your Wellness Options</string>
+    <string name="splash2_subtitle">Indulge in spa bookings, premium products, guided meditation, and personalized tracking</string>
+    <string name="splash2_button">Next</string>
+
+    <!-- Splash 3 -->
+    <string name="splash3_title">Begin Your Personalized Path</string>
+    <string name="splash3_subtitle">Tailor your wellness with custom meditation and tracking. Start your unique journey today</string>
+    <string name="splash3_button">Get Started</string>
+
+    <!-- Section Titles -->
+    <string name="section_exclusive_spa">Exclusive Spa Retreats</string>
+    <string name="section_view_all">View All</string>
+    <string name="section_wellness_products">Luxury Wellness Products</string>
+    <string name="section_meditation">Daily Guided Meditation</string>
+
+    <!-- Spa Cards -->
+    <string name="spa_aromatherapy">Aromatherapy Massage</string>
+    <string name="spa_hot_stone">Hot Stone Therapy</string>
+    <string name="spa_caviar">Caviar Facial</string>
+
+    <!-- Product Cards -->
+    <string name="product_elixir">SeaVeda Body Elixir</string>
+    <string name="product_elixir_price">$49.99</string>
+    <string name="product_hair_treatment">Hair Treatment</string>
+    <string name="product_hair_treatment_price">$59.99</string>
+    <string name="product_oil">Hair Treatment Oil</string>
+    <string name="product_oil_price">$39.99</string>
+    <string name="product_perfume">Tuberose Perfume</string>
+    <string name="product_perfume_price">$5.99</string>
+
+    <!-- Meditation Cards -->
+    <string name="meditation_morning_title">Morning Meditation</string>
+    <string name="meditation_morning_desc">Start your day with peace and mindfulness</string>
+    <string name="meditation_evening_title">Evening Relaxation</string>
+    <string name="meditation_evening_desc">Wind down with peaceful evening meditation</string>
+    <string name="button_start_now">Start Now</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_spa_services">Spa Services</string>
+    <string name="cd_wellness_products">Wellness Products</string>
+    <string name="cd_meditation">Meditation</string>
+    <string name="cd_meditation1">Meditation 1</string>
+    <string name="cd_meditation2">Meditation 2</string>
+
+    <string name="meditation_session_title">Guided Meditation</string>
+    <string name="meditation_session_desc">Relax, breathe, and immerse yourself in a calming guided session designed
+        to restore balance and tranquility.</string>
+    <string name="play_now">Play Now</string>
+
+    <!-- Meditation Page -->
+    <string name="meditation_page_title">Guided Meditation</string>
+    <string name="meditation_page_subtitle">Choose a session below to relax, focus, and rejuvenate your mind and body.</string>
+    <string name="meditation_session_1_title">Morning Energy Boost</string>
+    <string name="meditation_session_1_desc">Start your day energized and focused with this 10-minute guided meditation.</string>
+    <string name="meditation_session_2_title">Calm and Relax</string>
+    <string name="meditation_session_2_desc">Wind down after a long day and release stress with this 15-minute calming session.</string>
+    <string name="meditation_session_3_title">Focus and Clarity</string>
+    <string name="meditation_session_3_desc">Enhance concentration and mental clarity with this 12-minute guided practice.</string>
+    <string name="meditation_session_4_title">Sleep Well</string>
+    <string name="meditation_session_4_desc">Prepare your mind and body for a restful sleep with this 20-minute session.</string>
+</resources>
